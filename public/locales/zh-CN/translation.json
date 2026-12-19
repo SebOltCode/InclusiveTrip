@@ -130,7 +130,10 @@
     "last_name": "姓氏",
     "email": "电子邮件",
     "save_changes": "保存更改",
-    "update_success": "用户数据已成功更新。"
+    "update_success": "用户数据已成功更新。",
+    "current_password": "当前密码",
+    "current_password_hint": "如需更改电子邮件地址，请输入当前密码。",
+    "wrong_current_password": "当前密码不正确。"
   },
   "map": {
     "where_to_travel": "您想去哪里旅行？",
@@ -300,7 +303,8 @@
     "account_blocked": "此账户已被封禁。",
     "generic_error": "哎呀，出错了。请稍后再试。",
     "goodbye": "再见！",
-    "email_exists": "该电子邮件地址已注册账户。"
+    "email_exists": "该电子邮件地址已注册账户。",
+    "too_many_requests": "尝试次数过多。请等待几分钟后再试。"
   },
   "profilePhoto": {
     "alt": "头像",

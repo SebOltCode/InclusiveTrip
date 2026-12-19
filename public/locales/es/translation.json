@@ -130,7 +130,10 @@
     "last_name": "Apellido",
     "email": "Correo electrónico",
     "save_changes": "Guardar cambios",
-    "update_success": "Datos de usuario actualizados exitosamente."
+    "update_success": "Datos de usuario actualizados exitosamente.",
+    "current_password": "Contraseña actual",
+    "current_password_hint": "Para cambiar tu correo electrónico, introduce tu contraseña actual.",
+    "wrong_current_password": "La contraseña actual es incorrecta."
   },
   "map": {
     "where_to_travel": "¿A dónde quieres viajar?",
@@ -300,7 +303,8 @@
     "account_blocked": "Esta cuenta está bloqueada.",
     "generic_error": "Vaya, esto no debería haber pasado. Por favor, inténtalo de nuevo más tarde.",
     "goodbye": "¡Hasta pronto!",
-    "email_exists": "Ya existe una cuenta con esta dirección de correo electrónico."
+    "email_exists": "Ya existe una cuenta con esta dirección de correo electrónico.",
+    "too_many_requests": "Demasiados intentos. Espera unos minutos e inténtalo de nuevo."
   },
   "profilePhoto": {
     "alt": "Foto de perfil",

@@ -38,6 +38,8 @@ export const AuthProvider = ({ children }) => {
         toast.error(t("auth.invalid_credentials"));
       } else if (status === 403) {
         toast.error(t("auth.account_blocked"));
+      } else if (status === 429) {
+        toast.error(t("auth.too_many_requests"));
       } else {
         toast.error(t("auth.generic_error"));
       }

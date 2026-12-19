@@ -130,7 +130,10 @@
     "last_name": "Nama belakang",
     "email": "Email",
     "save_changes": "Simpan perubahan",
-    "update_success": "Data pengguna berhasil diperbarui."
+    "update_success": "Data pengguna berhasil diperbarui.",
+    "current_password": "Kata sandi saat ini",
+    "current_password_hint": "Untuk mengubah alamat email, masukkan kata sandi saat ini.",
+    "wrong_current_password": "Kata sandi saat ini salah."
   },
   "map": {
     "where_to_travel": "Kemana Anda ingin bepergian?",
@@ -300,7 +303,8 @@
     "account_blocked": "Akun ini diblokir.",
     "generic_error": "Ups, seharusnya ini tidak terjadi. Silakan coba lagi nanti.",
     "goodbye": "Sampai jumpa!",
-    "email_exists": "Akun dengan alamat email ini sudah ada."
+    "email_exists": "Akun dengan alamat email ini sudah ada.",
+    "too_many_requests": "Terlalu banyak percobaan. Harap tunggu beberapa menit lalu coba lagi."
   },
   "profilePhoto": {
     "alt": "Foto profil",

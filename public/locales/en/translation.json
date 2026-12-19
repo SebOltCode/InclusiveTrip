@@ -130,7 +130,10 @@
     "last_name": "Last name",
     "email": "Email",
     "save_changes": "Save changes",
-    "update_success": "User data updated successfully."
+    "update_success": "User data updated successfully.",
+    "current_password": "Current password",
+    "current_password_hint": "To change your email address, please enter your current password.",
+    "wrong_current_password": "The current password is incorrect."
   },
   "map": {
     "where_to_travel": "Where do you want to travel?",
@@ -300,7 +303,8 @@
     "account_blocked": "This account is blocked.",
     "generic_error": "Oops, that shouldn't have happened. Please try again later.",
     "goodbye": "Goodbye!",
-    "email_exists": "An account with this email address already exists."
+    "email_exists": "An account with this email address already exists.",
+    "too_many_requests": "Too many attempts. Please wait a few minutes and try again."
   },
   "profilePhoto": {
     "alt": "Profile photo",

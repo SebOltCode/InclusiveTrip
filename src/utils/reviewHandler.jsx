@@ -5,18 +5,23 @@ export const createReview = async (ratingData) => {
     return response.data.id;
 };
 
+// Saves all barrier ratings of a review in one request (replaces existing ones atomically)
+const saveBarrierRatings = (reviewId, ratings) =>
+    api.put(`/barriersReviews/review/${reviewId}`, { ratings });
+
 export const createBarrierReviews = async (barriersReviews, reviewId) => {
-    for (const { barrierId, rating } of barriersReviews) {
-        await api.post("/barriersReviews", { barrierId, reviewId, reviews: rating });
-    }
+    if (barriersReviews.length === 0) return;
+    await saveBarrierRatings(
+        reviewId,
+        barriersReviews.map(({ barrierId, rating }) => ({ barrierId, reviews: rating }))
+    );
 };
 
-// Replaces all barrier ratings of a review
 export const updateBarrierReviews = async (barriersReviews, reviewId) => {
-    await api.delete(`/barriersReviews/review/${reviewId}`);
-    for (const { barrierId, reviews } of barriersReviews) {
-        await api.post("/barriersReviews", { barrierId, reviewId, reviews: Number(reviews) });
-    }
+    await saveBarrierRatings(
+        reviewId,
+        barriersReviews.map(({ barrierId, reviews }) => ({ barrierId, reviews: Number(reviews) }))
+    );
 };
 
 export const uploadReviewPhotos = async (files, reviewId) => {

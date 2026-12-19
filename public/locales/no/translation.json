@@ -130,7 +130,10 @@
     "last_name": "Etternavn",
     "email": "E-post",
     "save_changes": "Lagre endringer",
-    "update_success": "Brukerdataene er oppdatert."
+    "update_success": "Brukerdataene er oppdatert.",
+    "current_password": "Nåværende passord",
+    "current_password_hint": "Skriv inn ditt nåværende passord for å endre e-postadressen.",
+    "wrong_current_password": "Det nåværende passordet er feil."
   },
   "map": {
     "where_to_travel": "Hvor vil du reise?",
@@ -300,7 +303,8 @@
     "account_blocked": "Denne kontoen er sperret.",
     "generic_error": "Oi, det skulle ikke ha skjedd. Prøv igjen senere.",
     "goodbye": "Ha det!",
-    "email_exists": "Det finnes allerede en konto med denne e-postadressen."
+    "email_exists": "Det finnes allerede en konto med denne e-postadressen.",
+    "too_many_requests": "For mange forsøk. Vent noen minutter og prøv igjen."
   },
   "profilePhoto": {
     "alt": "Profilbilde",

@@ -1,4 +1,4 @@
-import { useContext } from "react";
+import { lazy, Suspense, useContext } from "react";
 import {
   createBrowserRouter,
   createRoutesFromElements,
@@ -11,21 +11,30 @@ import {
 import { I18nextProvider } from "react-i18next";
 import i18n from "./i18n";
 import Home from "./components/Home";
-import Ratings from "./components/Ratings";
-import CreateRating from "./components/CreateRating";
-import User from "./components/User";
-import Login from "./components/Login";
-import NotFound from "./components/NotFound";
-import Signup from "./components/Signup";
 import MainLayout from "./components/MainLayout";
-import Map from "./components/Map";
-import Impressum from "./components/Impressum";
-import Dataprotection from "./components/Dataprotection";
-import Aboutus from "./components/Aboutus";
-import DetailReview from "./components/DetailReview";
-import ReviewEdit from "./components/ReviewEdit";
+import NotFound from "./components/NotFound";
 import Loading from "./components/Loading";
 import { AuthContext } from "./components/AuthContext";
+
+// Pages other than the start page are loaded on demand, so the first visit downloads much less
+// (the map page alone pulls in Leaflet and the geosearch plugin)
+const Ratings = lazy(() => import("./components/Ratings"));
+const CreateRating = lazy(() => import("./components/CreateRating"));
+const User = lazy(() => import("./components/User"));
+const Login = lazy(() => import("./components/Login"));
+const Signup = lazy(() => import("./components/Signup"));
+const Map = lazy(() => import("./components/Map"));
+const Impressum = lazy(() => import("./components/Impressum"));
+const Dataprotection = lazy(() => import("./components/Dataprotection"));
+const Aboutus = lazy(() => import("./components/Aboutus"));
+const DetailReview = lazy(() => import("./components/DetailReview"));
+const ReviewEdit = lazy(() => import("./components/ReviewEdit"));
+
+const page = (Component) => (
+  <Suspense fallback={<Loading />}>
+    <Component />
+  </Suspense>
+);
 
 const ProtectedRoute = () => {
   const { userInfo, authLoading } = useContext(AuthContext);
@@ -43,18 +52,18 @@ const router = createBrowserRouter(
   createRoutesFromElements(
     <Route path="/" element={<MainLayout />}>
       <Route index element={<Home />} />
-      <Route path="ratings/:placeId" element={<Ratings />} />
-      <Route path="impressum" element={<Impressum />} />
-      <Route path="detailreview/:reviewId" element={<DetailReview />} />
-      <Route path="datenschutz" element={<Dataprotection />} />
-      <Route path="ueberuns" element={<Aboutus />} />
-      <Route path="map" element={<Map />} />
-      <Route path="signup" element={<Signup />} />
-      <Route path="login" element={<Login />} />
+      <Route path="ratings/:placeId" element={page(Ratings)} />
+      <Route path="impressum" element={page(Impressum)} />
+      <Route path="detailreview/:reviewId" element={page(DetailReview)} />
+      <Route path="datenschutz" element={page(Dataprotection)} />
+      <Route path="ueberuns" element={page(Aboutus)} />
+      <Route path="map" element={page(Map)} />
+      <Route path="signup" element={page(Signup)} />
+      <Route path="login" element={page(Login)} />
       <Route element={<ProtectedRoute />}>
-        <Route path="create/:placeId" element={<CreateRating />} />
-        <Route path="review-edit/:reviewId" element={<ReviewEdit />} />
-        <Route path="user" element={<User />} />
+        <Route path="create/:placeId" element={page(CreateRating)} />
+        <Route path="review-edit/:reviewId" element={page(ReviewEdit)} />
+        <Route path="user" element={page(User)} />
       </Route>
       <Route path="*" element={<NotFound />} />
     </Route>
@@ -64,7 +73,16 @@ const router = createBrowserRouter(
 function App() {
   return (
     <I18nextProvider i18n={i18n}>
-      <RouterProvider router={router} />
+      {/* Translations load asynchronously; components wait here instead of rendering untranslated keys */}
+      <Suspense
+        fallback={
+          <div className="flex justify-center items-center p-16" role="status" aria-label="Loading">
+            <span className="loading loading-spinner loading-lg" aria-hidden="true"></span>
+          </div>
+        }
+      >
+        <RouterProvider router={router} />
+      </Suspense>
     </I18nextProvider>
   );
 }

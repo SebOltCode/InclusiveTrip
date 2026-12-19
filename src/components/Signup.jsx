@@ -50,6 +50,8 @@ export default function SignupForm() {
     } catch (error) {
       if (error.response?.status === 409) {
         toast.error(t("auth.email_exists"));
+      } else if (error.response?.status === 429) {
+        toast.error(t("auth.too_many_requests"));
       } else {
         toast.error(t("registerpage.register_error_toast"));
       }

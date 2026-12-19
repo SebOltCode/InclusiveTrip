@@ -130,7 +130,10 @@
     "last_name": "姓",
     "email": "メール",
     "save_changes": "変更を保存",
-    "update_success": "ユーザーデータが正常に更新されました。"
+    "update_success": "ユーザーデータが正常に更新されました。",
+    "current_password": "現在のパスワード",
+    "current_password_hint": "メールアドレスを変更するには、現在のパスワードを入力してください。",
+    "wrong_current_password": "現在のパスワードが正しくありません。"
   },
   "map": {
     "where_to_travel": "どこに旅行したいですか？",
@@ -300,7 +303,8 @@
     "account_blocked": "このアカウントはブロックされています。",
     "generic_error": "問題が発生しました。しばらくしてからもう一度お試しください。",
     "goodbye": "さようなら！",
-    "email_exists": "このメールアドレスのアカウントは既に存在します。"
+    "email_exists": "このメールアドレスのアカウントは既に存在します。",
+    "too_many_requests": "試行回数が多すぎます。数分待ってから再度お試しください。"
   },
   "profilePhoto": {
     "alt": "プロフィール写真",

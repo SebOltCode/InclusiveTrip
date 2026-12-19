@@ -8,6 +8,7 @@ export function UserProfileForm() {
   const { t } = useTranslation();
   const { userInfo, setUserInfo } = useContext(AuthContext);
   const [formData, setFormData] = useState({ firstName: "", lastName: "", email: "" });
+  const [currentPassword, setCurrentPassword] = useState("");
 
   useEffect(() => {
     setFormData({
@@ -16,6 +17,9 @@ export function UserProfileForm() {
       email: userInfo.email,
     });
   }, [userInfo]);
+
+  // The backend requires the current password to change the email address
+  const emailChanged = formData.email !== userInfo.email;
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -26,12 +30,18 @@ export function UserProfileForm() {
     e.preventDefault();
     try {
       // Only the editable profile fields are sent; role, password etc. stay untouched
-      const response = await api.put(`/users/${userInfo.id}`, formData);
+      const payload = emailChanged ? { ...formData, currentPassword } : formData;
+      const response = await api.put(`/users/${userInfo.id}`, payload);
       setUserInfo(response.data);
+      setCurrentPassword("");
       toast.success(t("userProfileForm.update_success"));
     } catch (error) {
       console.error("Error updating user data:", error);
-      toast.error(getErrorMessage(error));
+      toast.error(
+        error.response?.status === 401
+          ? t("userProfileForm.wrong_current_password")
+          : getErrorMessage(error)
+      );
     }
   };
 
@@ -67,6 +77,31 @@ export function UserProfileForm() {
             />
           </div>
         ))}
+
+        {emailChanged && (
+          <div className="flex flex-col items-start gap-2 w-full">
+            <label
+              htmlFor="currentPassword"
+              className="w-full text-sm sm:text-base font-normal leading-[140%] text-[#1E1E1E]"
+            >
+              {t("userProfileForm.current_password")}
+            </label>
+            <input
+              className="flex items-center px-4 py-3 w-full bg-white border border-[#D9D9D9] rounded-lg"
+              type="password"
+              id="currentPassword"
+              name="currentPassword"
+              autoComplete="current-password"
+              aria-describedby="currentPassword-hint"
+              required
+              value={currentPassword}
+              onChange={(e) => setCurrentPassword(e.target.value)}
+            />
+            <p id="currentPassword-hint" className="text-sm text-gray-600">
+              {t("userProfileForm.current_password_hint")}
+            </p>
+          </div>
+        )}
       </div>
       <div className="mt-8 flex justify-center items-center">
         <button

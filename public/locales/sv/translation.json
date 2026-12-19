@@ -130,7 +130,10 @@
     "last_name": "Efternamn",
     "email": "E-post",
     "save_changes": "Spara ändringar",
-    "update_success": "Användardata uppdaterades framgångsrikt."
+    "update_success": "Användardata uppdaterades framgångsrikt.",
+    "current_password": "Nuvarande lösenord",
+    "current_password_hint": "Ange ditt nuvarande lösenord för att ändra e-postadressen.",
+    "wrong_current_password": "Det nuvarande lösenordet är fel."
   },
   "map": {
     "where_to_travel": "Vart vill du resa?",
@@ -300,7 +303,8 @@
     "account_blocked": "Det här kontot är spärrat.",
     "generic_error": "Hoppsan, det borde inte ha hänt. Försök igen senare.",
     "goodbye": "Hej då!",
-    "email_exists": "Det finns redan ett konto med den här e-postadressen."
+    "email_exists": "Det finns redan ett konto med den här e-postadressen.",
+    "too_many_requests": "För många försök. Vänta några minuter och försök igen."
   },
   "profilePhoto": {
     "alt": "Profilbild",

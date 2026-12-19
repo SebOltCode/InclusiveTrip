@@ -130,7 +130,10 @@
     "last_name": "Soyisim",
     "email": "E-posta",
     "save_changes": "Değişiklikleri Kaydet",
-    "update_success": "Kullanıcı verileri başarıyla güncellendi."
+    "update_success": "Kullanıcı verileri başarıyla güncellendi.",
+    "current_password": "Mevcut şifre",
+    "current_password_hint": "E-posta adresini değiştirmek için mevcut şifreni gir.",
+    "wrong_current_password": "Mevcut şifre yanlış."
   },
   "map": {
     "where_to_travel": "Nereye seyahat etmek istersiniz?",
@@ -300,7 +303,8 @@
     "account_blocked": "Bu hesap engellenmiş.",
     "generic_error": "Hay aksi, bu olmamalıydı. Lütfen daha sonra tekrar deneyin.",
     "goodbye": "Hoşça kal!",
-    "email_exists": "Bu e-posta adresiyle zaten bir hesap var."
+    "email_exists": "Bu e-posta adresiyle zaten bir hesap var.",
+    "too_many_requests": "Çok fazla deneme. Lütfen birkaç dakika bekleyip tekrar dene."
   },
   "profilePhoto": {
     "alt": "Profil fotoğrafı",

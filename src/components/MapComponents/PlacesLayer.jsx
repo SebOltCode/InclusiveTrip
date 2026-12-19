@@ -1,8 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useMap } from "react-leaflet";
 import L from "leaflet";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import ReactDOMServer from "react-dom/server";
 import {
   faCamera,
   faCoffee,
@@ -36,15 +34,17 @@ const iconMap = Object.fromEntries(
   }).map(([key, icon]) => [key.toLowerCase(), icon])
 );
 
+// Colors come from the database and end up in HTML, so only plain color values are accepted
+const SAFE_COLOR = /^(#[0-9a-f]{3,8}|[a-z]{3,20})$/i;
+
+// Builds the marker SVG directly from the icon data (no react-dom/server in the bundle)
 const createIcon = (category) => {
-  const icon = iconMap[category.icon?.toLowerCase()] || faCoffee;
+  const [width, height, , , path] = (iconMap[category.icon?.toLowerCase()] || faCoffee).icon;
+  const color = SAFE_COLOR.test(category.iconColor || "") ? category.iconColor : "black";
+  const paths = (Array.isArray(path) ? path : [path]).map((d) => `<path fill="currentColor" d="${d}"/>`).join("");
   return new L.DivIcon({
     className: "leaflet-div-icon",
-    html: ReactDOMServer.renderToString(
-      <div style={{ fontSize: "26px", color: category.iconColor }}>
-        <FontAwesomeIcon icon={icon} />
-      </div>
-    ),
+    html: `<div style="font-size:26px;color:${color}"><svg viewBox="0 0 ${width} ${height}" style="height:1em;width:auto" aria-hidden="true">${paths}</svg></div>`,
   });
 };
 
