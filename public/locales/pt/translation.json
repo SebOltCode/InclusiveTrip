@@ -186,9 +186,7 @@
     "back": "Voltar"
   },
   "reviewEdit": {
-    "had": "tinha",
-    "on": "em",
-    "rated": "avaliado",
+    "title": "{{userName}} avaliou {{placeName}} em {{date}}",
     "learn_more": "Saiba mais sobre esta avaliação.",
     "suitable_for": "Adequado para",
     "icon_map": "Mapa de ícones",

@@ -186,9 +186,7 @@
     "back": "Powrót"
   },
   "reviewEdit": {
-    "had": "miał",
-    "on": "na",
-    "rated": "oceniono",
+    "title": "{{userName}} ocenił(a) {{placeName}} dnia {{date}}",
     "learn_more": "Dowiedz się więcej o tej recenzji.",
     "suitable_for": "Odpowiednie dla",
     "icon_map": "Ikona mapy",

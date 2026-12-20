@@ -186,9 +186,7 @@
     "back": "رجوع"
   },
   "reviewEdit": {
-    "had": "كان",
-    "on": "في",
-    "rated": "تم التقييم",
+    "title": "قيّم {{userName}} {{placeName}} في {{date}}",
     "learn_more": "تعرف على المزيد حول هذه المراجعة.",
     "suitable_for": "مناسب لـ",
     "icon_map": "خريطة الأيقونات",

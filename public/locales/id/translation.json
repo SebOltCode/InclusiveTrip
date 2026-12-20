@@ -186,9 +186,7 @@
     "back": "Kembali"
   },
   "reviewEdit": {
-    "had": "memiliki",
-    "on": "pada",
-    "rated": "dinilai",
+    "title": "{{userName}} menilai {{placeName}} pada {{date}}",
     "learn_more": "Pelajari lebih lanjut tentang ulasan ini.",
     "suitable_for": "Cocok untuk",
     "icon_map": "Peta ikon",

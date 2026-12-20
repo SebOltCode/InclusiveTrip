@@ -186,9 +186,7 @@
     "back": "กลับ"
   },
   "reviewEdit": {
-    "had": "มี",
-    "on": "เมื่อ",
-    "rated": "ให้คะแนน",
+    "title": "{{userName}} ให้คะแนน {{placeName}} เมื่อ {{date}}",
     "learn_more": "เรียนรู้เพิ่มเติมเกี่ยวกับรีวิวนี้",
     "suitable_for": "เหมาะสำหรับ",
     "icon_map": "ไอคอนแผนที่",

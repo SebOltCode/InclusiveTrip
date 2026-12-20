@@ -186,9 +186,7 @@
     "back": "戻る"
   },
   "reviewEdit": {
-    "had": "を持っている",
-    "on": "に",
-    "rated": "評価済み",
+    "title": "{{userName}}さんが{{date}}に{{placeName}}を評価しました",
     "learn_more": "このレビューについてさらに知る。",
     "suitable_for": "に適している",
     "icon_map": "アイコン地図",

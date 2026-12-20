@@ -186,9 +186,7 @@
     "back": "Назад"
   },
   "reviewEdit": {
-    "had": "имел",
-    "on": "на",
-    "rated": "оценено",
+    "title": "{{userName}} оценил(а) {{placeName}} {{date}}",
     "learn_more": "Узнать больше об этом отзыве.",
     "suitable_for": "Подходит для",
     "icon_map": "Карта значков",

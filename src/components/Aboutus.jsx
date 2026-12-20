@@ -23,7 +23,7 @@ const Aboutus = () => {
       <h2 className="text-2xl font-semibold mb-4">{t("our_team")}</h2>
       <p className="text-gray-700 leading-relaxed mb-6">{t("about_us_7")}</p>
 
-      <div className="flex flex-wrap justify-center space-x-6">
+      <div className="flex flex-wrap justify-center gap-x-6">
         <div className="text-center mb-6">
           <img
             src="/images/Photosebastian.jpeg"
