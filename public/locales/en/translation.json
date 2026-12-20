@@ -186,9 +186,7 @@
     "back": "Back"
   },
   "reviewEdit": {
-    "had": "had",
-    "on": "on",
-    "rated": "rated",
+    "title": "{{userName}} rated {{placeName}} on {{date}}",
     "learn_more": "Learn more about this review.",
     "suitable_for": "Suitable for",
     "icon_map": "Icon map",

@@ -24,7 +24,7 @@ const ReviewEdit = () => {
   const [notFound, setNotFound] = useState(false);
   const [showDeleteModal, setShowDeleteModal] = useState(false);
   const navigate = useNavigate();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   useEffect(() => {
     let cancelled = false;
@@ -91,9 +91,12 @@ const ReviewEdit = () => {
           <div className="flex flex-col md:flex-row w-full p-8">
             <div className="flex flex-col w-full md:w-2/3 text-left">
               <h1 className="font-poppins font-extrabold text-2xl md:text-4xl lg:text-5xl leading-tight text-black">
-                {rating.User?.firstName} {t("reviewEdit.had")} {rating.placeName}{" "}
-                {t("reviewEdit.on")} {new Date(rating.createdAt).toLocaleDateString()}{" "}
-                {t("reviewEdit.rated")}
+                {/* One sentence per language, so every language can use its own word order */}
+                {t("reviewEdit.title", {
+                  userName: rating.User?.firstName,
+                  placeName: rating.placeName,
+                  date: new Date(rating.createdAt).toLocaleDateString(i18n.language),
+                })}
               </h1>
               <div className="mt-4 text-[#1E1E1E] font-poppins font-medium text-lg md:text-2xl lg:text-3xl leading-[1.5]">
                 {t("reviewEdit.learn_more")}
@@ -122,14 +125,14 @@ const ReviewEdit = () => {
           <div className="p-6 w-full">
             <ul className="list-none space-y-4">
               {barrierRatings.map((barrierRating) => (
-                <li key={barrierRating.id} className="flex items-center space-x-4">
+                <li key={barrierRating.id} className="flex items-center gap-x-4">
                   <div className="w-4 h-4 bg-[#FFD700] rounded-full"></div>
                   <span className="flex-1 text-lg" id={`barrier-label-${barrierRating.barrierId}`}>
                     {t("reviewEdit.suitable_for")}{" "}
                     {t(`barriers.barrier${barrierRating.barrierId}`)}
                   </span>
                   <div
-                    className="flex space-x-1 rating ml-auto"
+                    className="flex gap-x-1 rating ms-auto"
                     role="radiogroup"
                     aria-labelledby={`barrier-label-${barrierRating.barrierId}`}
                   >
@@ -164,7 +167,7 @@ const ReviewEdit = () => {
           ></textarea>
         </div>
 
-        <div className="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 w-full">
+        <div className="flex flex-col md:flex-row items-center justify-center gap-4 w-full">
           <button
             type="button"
             className="btn bg-yellow-400 border-black w-3/4 md:w-auto px-8 font-normal"
@@ -205,7 +208,7 @@ const ReviewEdit = () => {
             <h2 id="delete-modal-title" className="text-xl font-semibold mb-4">
               {t("reviewEdit.confirm_delete")}
             </h2>
-            <div className="flex justify-end space-x-4">
+            <div className="flex justify-end gap-x-4">
               <button
                 type="button"
                 className="btn bg-gray-300 px-4 py-2 rounded"

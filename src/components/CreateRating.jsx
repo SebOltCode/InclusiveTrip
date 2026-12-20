@@ -159,7 +159,7 @@ function CreateRating() {
           <div className="p-6 w-full">
             <ul className="list-none space-y-4">
               {barriersReviews.map((barrierReview) => (
-                <li key={barrierReview.barrierId} className="flex items-center space-x-4">
+                <li key={barrierReview.barrierId} className="flex items-center gap-x-4">
                   <div className="w-4 h-4 bg-[#FFD700] rounded-full"></div>
                   <span className="flex-1 text-lg" id={`barrier-label-${barrierReview.barrierId}`}>
                     {t("createRating.barrierSuitable", {
@@ -167,7 +167,7 @@ function CreateRating() {
                     })}
                   </span>
                   <div
-                    className="flex space-x-1 rating ml-auto"
+                    className="flex gap-x-1 rating ms-auto"
                     role="radiogroup"
                     aria-labelledby={`barrier-label-${barrierReview.barrierId}`}
                   >
@@ -242,7 +242,7 @@ function CreateRating() {
                         value={barrier.id}
                         checked={selectedBarriers.includes(barrier.id)}
                         onChange={handleCheckboxChange}
-                        className="mr-2"
+                        className="me-2"
                       />
                       <label htmlFor={`barrier-${barrier.id}`}>
                         {t(`barriers.barrier${barrier.id}`, { defaultValue: barrier.name })}
@@ -250,7 +250,7 @@ function CreateRating() {
                     </div>
                   ))}
                 </div>
-                <div className="flex justify-end space-x-4">
+                <div className="flex justify-end gap-x-4">
                   <button
                     type="button"
                     className="btn bg-gray-300 px-4 py-2 rounded"

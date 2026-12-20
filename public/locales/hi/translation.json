@@ -186,9 +186,7 @@
     "back": "वापस"
   },
   "reviewEdit": {
-    "had": "था",
-    "on": "पर",
-    "rated": "रेटेड",
+    "title": "{{userName}} ने {{date}} को {{placeName}} का मूल्यांकन किया",
     "learn_more": "इस समीक्षा के बारे में अधिक जानें।",
     "suitable_for": "के लिए उपयुक्त",
     "icon_map": "आइकन मानचित्र",

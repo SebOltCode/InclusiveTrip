@@ -186,9 +186,7 @@
     "back": "Zurück"
   },
   "reviewEdit": {
-    "had": "hat",
-    "on": "am",
-    "rated": "bewertet",
+    "title": "{{userName}} hat {{placeName}} am {{date}} bewertet",
     "learn_more": "Erfahre folgend mehr über diese Bewertung.",
     "suitable_for": "Für",
     "icon_map": "Icon Karte",

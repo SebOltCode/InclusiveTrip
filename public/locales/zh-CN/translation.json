@@ -186,9 +186,7 @@
     "back": "返回"
   },
   "reviewEdit": {
-    "had": "有",
-    "on": "于",
-    "rated": "评价",
+    "title": "{{userName}} 于 {{date}} 评价了 {{placeName}}",
     "learn_more": "了解有关此评论的更多信息。",
     "suitable_for": "适合",
     "icon_map": "图标地图",

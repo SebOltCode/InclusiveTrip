@@ -29,12 +29,12 @@ const Home = () => {
               {t("welcome")}
             </h1>
           </div>
-          <div className="flex flex-col sm:flex-row items-center justify-left ml-8">
+          <div className="flex flex-col sm:flex-row items-center justify-left ms-8">
             <div className="hidden lg:flex flex-col items-center text-center p-4 w-1/4 sm:w-1/6 h-auto font-poppins font-medium text-[20px] sm:text-[32px] leading-[30px] sm:leading-[48px] text-[#1E1E1E]">
               <div className="text-[20px] sm:text-[32px] leading-[30px] sm:leading-[48px]">
                 <Countratings />
               </div>
-              <div className="text-[12px] sm:text-[18px] leading-[18px] sm:leading-[27px] mt-2 ml-4 sm:ml-0">
+              <div className="text-[12px] sm:text-[18px] leading-[18px] sm:leading-[27px] mt-2 ms-4 sm:ms-0">
                 {t("ratings")}
               </div>
             </div>
@@ -50,7 +50,7 @@ const Home = () => {
           </div>
 
           <div className="flex flex-col items-center justify-center mt-4 sm:mt-8 p-2 sm:p-4 gap-4 sm:gap-6 md:mt-0">
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-left space-y-2 sm:space-y-0 sm:space-x-4 w-full">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-left gap-2 sm:gap-4 w-full">
               <div className="p-2 sm:p-4 w-full sm:w-auto">
                 <CitySelector
                   selectedCity={selectedCity}

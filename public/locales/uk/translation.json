@@ -186,9 +186,7 @@
     "back": "Назад"
   },
   "reviewEdit": {
-    "had": "мав",
-    "on": "на",
-    "rated": "оцінено",
+    "title": "{{userName}} оцінив(ла) {{placeName}} {{date}}",
     "learn_more": "Дізнатися більше про цей відгук.",
     "suitable_for": "Підходить для",
     "icon_map": "Карта іконок",

@@ -75,7 +75,7 @@ const DetailReview = () => {
         <div className="p-6">
           <ul className="list-none space-y-4">
             {barrierRatings.map((barrierRating) => (
-              <li key={barrierRating.id} className="flex items-center space-x-4">
+              <li key={barrierRating.id} className="flex items-center gap-x-4">
                 <div className="w-4 h-4 bg-[#FFD700] rounded-full"></div>
                 <span className="flex-1 text-lg">
                   {t("detailReview.suitable_for")}{" "}

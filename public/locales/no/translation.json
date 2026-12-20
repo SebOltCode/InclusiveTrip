@@ -186,9 +186,7 @@
     "back": "Tilbake"
   },
   "reviewEdit": {
-    "had": "hadde",
-    "on": "den",
-    "rated": "vurdert",
+    "title": "{{userName}} vurderte {{placeName}} den {{date}}",
     "learn_more": "Les mer om denne vurderingen.",
     "suitable_for": "Egnet for",
     "icon_map": "Ikonkart",

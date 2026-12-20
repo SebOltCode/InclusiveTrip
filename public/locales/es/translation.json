@@ -186,9 +186,7 @@
     "back": "Atrás"
   },
   "reviewEdit": {
-    "had": "tenía",
-    "on": "en",
-    "rated": "calificado",
+    "title": "{{userName}} calificó {{placeName}} el {{date}}",
     "learn_more": "Más información sobre esta reseña.",
     "suitable_for": "Adecuado para",
     "icon_map": "Mapa de iconos",

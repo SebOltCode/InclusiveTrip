@@ -186,9 +186,7 @@
     "back": "Tillbaka"
   },
   "reviewEdit": {
-    "had": "hade",
-    "on": "den",
-    "rated": "betygsatt",
+    "title": "{{userName}} betygsatte {{placeName}} den {{date}}",
     "learn_more": "Läs mer om detta omdöme.",
     "suitable_for": "Lämplig för",
     "icon_map": "Ikonkarta",

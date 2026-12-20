@@ -186,9 +186,7 @@
     "back": "Geri"
   },
   "reviewEdit": {
-    "had": "değerlendirdi",
-    "on": "tarihinde",
-    "rated": "değerlendirildi",
+    "title": "{{userName}}, {{placeName}} yerini {{date}} tarihinde değerlendirdi",
     "learn_more": "Bu değerlendirme hakkında daha fazla bilgi edinin.",
     "suitable_for": "Uygun",
     "icon_map": "Simge haritası",

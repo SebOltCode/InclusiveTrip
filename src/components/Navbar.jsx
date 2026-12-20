@@ -62,13 +62,13 @@ export default function Navbar() {
           </NavLink>
         </div>
         {userInfo && (
-          <div className="flex flex-col lg:flex-row items-center lg:ml-8 mr-10 lg:mr-0 text-left lg:text-left lg:order-2">
+          <div className="flex flex-col lg:flex-row items-center lg:ms-8 me-10 lg:me-0 text-left lg:text-left lg:order-2">
             <p className="lg:text-2xl font-semibold p-2">
               {t("welcome")} {userInfo.firstName}
             </p>
           </div>
         )}
-        <nav className="flex flex-row space-x-4 items-center lg:ml-auto lg:order-3">
+        <nav className="flex flex-row gap-x-4 items-center lg:ms-auto lg:order-3">
           <NavLink to="/" className="text-black underline mt-2 lg:mt-0">
             {t("home")}
           </NavLink>
@@ -91,13 +91,13 @@ export default function Navbar() {
           )}
           {!userInfo && (
             <NavLink to="/login" className="text-black underline mt-2 lg:mt-0">
-              <UserIcon className="w-6 h-6 mr-1 lg:mr-2" />
+              <UserIcon className="w-6 h-6 me-1 lg:me-2" />
             </NavLink>
           )}
           <div className="relative">
             <button
               onClick={toggleDropdown}
-              className="ml-4 bg-white border border-gray-300 rounded-lg px-4 py-2"
+              className="ms-4 bg-white border border-gray-300 rounded-lg px-4 py-2"
             >
               {i18n.language.toUpperCase()}
             </button>

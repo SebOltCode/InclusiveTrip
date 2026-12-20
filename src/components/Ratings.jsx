@@ -95,7 +95,7 @@ const Ratings = () => {
           <div className="p-6">
             <ul className="list-none space-y-4">
               {Object.keys(data.averageRatings).map((barrierId) => (
-                <li key={barrierId} className="flex items-center space-x-4">
+                <li key={barrierId} className="flex items-center gap-x-4">
                   <div className="w-4 h-4 bg-[#FFD700] rounded-full"></div>
                   <span className="flex-1 text-lg">
                     {t("ratingspage.average_rating_for")}{" "}
@@ -114,7 +114,7 @@ const Ratings = () => {
         {data.reviews.map((rating) => (
           <div
             key={rating.id}
-            className="container mx-auto w-full bg-[#C1DCDC] rounded-[24px] mt-16 pr-8"
+            className="container mx-auto w-full bg-[#C1DCDC] rounded-[24px] mt-16 pe-8"
           >
             <div className="w-full text-left p-8">
               <div className="flex flex-col md:flex-row items-center justify-between">

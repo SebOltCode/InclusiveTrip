@@ -83,7 +83,7 @@ const Map = () => {
                     e.preventDefault();
                     toggleModal();
                   }}
-                  className="text-blue-800 hover:underline md:ml-4"
+                  className="text-blue-800 hover:underline md:ms-4"
                 >
                   {t("map.how_search_works")}
                 </a>
@@ -93,7 +93,7 @@ const Map = () => {
                     e.preventDefault();
                     toggleModal();
                   }}
-                  className="md:ml-4"
+                  className="md:ms-4"
                 >
                   <img
                     src="/images/Icon_Karte.png"
@@ -106,7 +106,7 @@ const Map = () => {
           </div>
         </div>
 
-        <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 items-center mt-4 sm:mt-8">
+        <div className="flex flex-col sm:flex-row gap-4 items-center mt-4 sm:mt-8">
           <div className="p-2 sm:p-4 w-full sm:w-auto">
             <CitySelector
               selectedCity={selectedCity}
@@ -145,16 +145,16 @@ const Map = () => {
             </h2>
             <div className="text-[#1E1E1E] font-poppins font-medium text-lg sm:text-xl md:text-2xl lg:text-xl leading-tight">
               <div className="flex items-start mb-4">
-                <span className="mr-2">1.</span>
-                <p className="pl-2">{t("map.step1")}</p>
+                <span className="me-2">1.</span>
+                <p className="ps-2">{t("map.step1")}</p>
               </div>
               <div className="flex items-start mb-4">
-                <span className="mr-2">2.</span>
-                <p className="pl-2">{t("map.step2")}</p>
+                <span className="me-2">2.</span>
+                <p className="ps-2">{t("map.step2")}</p>
               </div>
               <div className="flex items-start mb-4">
-                <span className="mr-2">3.</span>
-                <p className="pl-2">{t("map.step3")}</p>
+                <span className="me-2">3.</span>
+                <p className="ps-2">{t("map.step3")}</p>
               </div>
             </div>
             <button
